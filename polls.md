@@ -34,7 +34,10 @@ To close the survey in `1 day` and `6 hours` I complete the option like this: `1
 Valid formats:
 
 * 1d6h3m2s
-* 50h3d1w
 * 5h
 * 72h2d
+{% endhint %}
+
+{% hint style="warning" %}
+Units are days (`d`), hours (`h`), minutes (`m`) and seconds (`s`). Weeks are not a unit: write `7d`, not `1w`.
 {% endhint %}
