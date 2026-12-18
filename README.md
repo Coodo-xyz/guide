@@ -6,6 +6,10 @@ coverY: -23
 
 # 🤖 Start
 
+{% hint style="warning" %}
+This guide has moved to [docs.coodo.xyz](https://docs.coodo.xyz). This repository is no longer updated, and help.coodo.xyz redirects there.
+{% endhint %}
+
 ## Invite the bot on your server
 
 {% hint style="info" %}
